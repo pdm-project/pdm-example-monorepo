@@ -4,3 +4,5 @@ build/
 dist/
 *.egg-info/
 .pdm-python
+
+.DS_Store
